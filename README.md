@@ -77,23 +77,3 @@ python student_manager.py
 ├── student_manager.py    # Main Python script
 ├── README.md             # Project documentation
 └── (Optional) requirements.txt
-
-📤 How to Push This Project to GitHub
-
-Use these commands:
-
-git init
-git add .
-git commit -m "Initial commit - Student Management System"
-git branch -M main
-git remote add origin https://github.com/yourusername/your-repo-name.git
-git push -u origin main
-
-🤝 Contributions
-
-Contributions, issues, and feature requests are welcome!
-Feel free to fork this repository and submit a pull request.
-
-📄 License
-
-This project is open-source and available under the MIT License.
